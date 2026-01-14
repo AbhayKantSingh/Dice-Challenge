@@ -1,0 +1,53 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.5fr 1fr 0.5fr;
+    font-family: "Comic Relief", system-ui;
+    font-weight: 400;
+    gap: 40px;
+    background-color: antiquewhite;
+}
+
+h1{
+    text-align: center;
+    font-size: 5rem;
+    margin: 0px;
+
+}
+
+.dice{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 0px;
+}
+
+.dice1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.dice2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.player{
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 0px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: last baseline;
+}
